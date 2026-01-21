@@ -5,12 +5,12 @@ public class Main{
         Student s1 = new Student();
         Student s2=new Student();
 
-        System.out.println(s2.rno);
-        System.out.println(s2.name);
-        System.out.println(s2.marks);
+       // System.out.println(s2.rno);
+       // System.out.println(s2.name);
+       // System.out.println(s2.marks);
 
         Student s3=new Student(s1);
-        System.out.println(s3.name);
+       // System.out.println(s3.name);
         //Student arpit=new Student(17,"Arpit",56);
         //System.out.println(arpit);
 
@@ -18,7 +18,11 @@ public class Main{
         Student two=one;
 
         one.name="Sassori";
-        System.out.println(two.name);
+       // System.out.println(two.name);
+
+       final A s7=new A("Saurav");
+       s7.name="other name";
+        System.out.println(s7.name);
 
     }
 }
@@ -50,3 +54,11 @@ class Student{
     }
 }
 
+class A{
+    final int mun=89;
+    String name;
+
+    public A(String name) {
+        this.name = name;
+    }
+}
